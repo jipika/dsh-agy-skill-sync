@@ -1,0 +1,5 @@
+# dsh-agy-skill-sync — bundle 层：插入 Host 层基础行。
+# 挂载走 profile package.json 的 link 依赖 + dsh.profile.bundles（本机惯例）。
+- insert:
+    - id: agy-skill-sync
+      name: dsh-agy-skill-sync

@@ -1,0 +1,14 @@
+{
+  "presetRoots": {
+    "standard": ["~/.dsh/skills"],
+    "writing": ["~/.dsh/skills-writing"],
+    "video": ["~/.dsh/skills-video", "~/.dsh/skills-comic"],
+    "cordis": ["~/.dsh/skills", "~/.dsh/skills-cordis"]
+  },
+  "fallbackPreset": "standard",
+  "targetRoot": "~/.gemini/config/skills",
+  "maxSkillBytes": 20971520,
+  "excludeNames": ["node_modules", ".git", "out", "tags.db", "*.log", ".dsh-skill-sync.json", ".dsh-skill-sync.lock", ".dsh-skill-sync.json.tmp-*"],
+  "syncTimeoutMs": 8000,
+  "agyPoolMirror": true
+}

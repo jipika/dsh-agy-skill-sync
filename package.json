@@ -1,0 +1,35 @@
+{
+  "name": "dsh-agy-skill-sync",
+  "version": "0.1.0",
+  "description": "Sync DSH per-preset filesystem skills into the agy (Antigravity CLI) skill root and mirror to the whole account pool via dsh-agy-link.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/config.js",
+    "lib/syncer.js",
+    "lib/agy-link.js",
+    "config.json",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "antigravity",
+    "agy",
+    "skills",
+    "preset",
+    "sync"
+  ]
+}
