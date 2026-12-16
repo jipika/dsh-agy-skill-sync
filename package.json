@@ -21,7 +21,8 @@
     "lib/agy-link.js",
     "config.json",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "keywords": [
     "dsh",
@@ -31,5 +32,10 @@
     "skills",
     "preset",
     "sync"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-agy-skill-sync.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-agy-skill-sync#readme"
 }
